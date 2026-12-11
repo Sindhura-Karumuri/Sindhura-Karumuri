@@ -14,7 +14,7 @@
 </p>
 
 <p>
-  <a href="mailto:karu07sind@gmail.com">
+  <a href="mailto:karumurisindhura07@gmail.com">
     <img src="https://img.shields.io/badge/Email-karu07sind@gmail.com-red?logo=gmail" />
   </a>
   <a href="https://www.linkedin.com/in/karumuri-sindhura/">
